@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sejal Khadkikar — Product Operations & Digital Systems Consultant for wellness, lifestyle, and early-stage digital product businesses. MVP planning, workflow systems, product documentation, user research, launch operations.">
+    <meta name="keywords" content="product operations, digital systems, MVP planning, workflow design, wellness products, startup consulting">
+    <meta name="author" content="Sejal Khadkikar">
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Sejal Khadkikar — Product Operations & Digital Systems Consulting",
+        "founder": "Sejal Khadkikar",
+        "url": "https://sagesystemsstudio.com",
+        "email": "khadkikarsejal@gmail.com",
+        "sameAs": "https://www.linkedin.com/in/sejal-khadkikar",
+        "serviceType": ["MVP Planning", "Workflow Systems", "Product Documentation", "User Research", "Launch Operations"]
+    }
+    </script>
+
+    <title>Sejal Khadkikar — Product Operations & Digital Systems Consulting</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Syne:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            /* Light Mode */
+            --navy: #0f1419;
+            --forest: #1b3a3a;
+            --gold: #d4a574;
+            --cream: #faf8f3;
+            --white: #ffffff;
+            --text: #1a1a1a;
+            --text-light: #666666;
+            --border: #e8e6e1;
+            --accent: #2d5a5a;
+            --bg-primary: #ffffff;
+            --bg-secondary: #faf8f3;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                /* Dark Mode */
+                --navy: #ffffff;
+                --forest: #f0f0f0;
+                --gold: #d4a574;
+                --cream: #0a0a0a;
+                --white: #1a1a1a;
+                --text: #e8e8e8;
+                --text-light: #a8a8a8;
+                --border: #333333;
+                --accent: #d4a574;
+                --bg-primary: #0f0f0f;
+                --bg-secondary: #1a1a1a;
+            }
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+
+        body {
+            font-family: 'Syne', sans-serif;
+            color: var(--text);
+            background: var(--bg-primary);
+            line-height: 1.65;
+            overflow-x: hidden;
+            transition: background 0.3s ease, color 0.3s ease;
+        }
+
+        /* Typography */
+        h1 {
+            font-family: 'Crimson Text', serif;
+            font-size: 4.5rem;
+            font-weight: 600;
+            line-height: 1.1;
+            letter-spacing: -0.03em;
+            color: var(--text);
+        }
+
+        h2 {
+            font-family: 'Crimson Text', serif;
+            font-size: 3rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            color: var(--text);
+        }
+
+        h3 {
+            font-family: 'Crimson Text', serif;
+            font-size: 1.6rem;
+            font-weight: 600;
+            color: var(--text);
+        }
+
+        p {
+            font-weight: 400;
+            line-height: 1.8;
+            font-size: 1rem;
+            color: var(--text);
+        }
+
+        .text-large {
+            font-size: 1.3rem;
+            line-height: 1.8;
+            font-weight: 300;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            padding: 1rem 3rem;
+            background: var(--bg-primary);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+
+        .logo-section {
+            display: flex;
+            flex-direction: column;
+            gap: 0.2rem;
+        }
+
+        .logo {
+            font-family: 'Crimson Text', serif;
+            font-size: 1.2rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            color: var(--text);
+            white-space: nowrap;
+        }
+
+        .logo-subtitle {
+            font-family: 'Syne', sans-serif;
+            font-size: 0.7rem;
+            letter-spacing: 0.1em;
+            color: var(--gold);
+            text-transform: uppercase;
+            font-weight: 500;
+            white-space: nowrap;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 3rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 400;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: width 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .cta-nav {
+            padding: 0.6rem 1.4rem;
+            background: var(--text);
+            color: var(--bg-primary);
+            border-radius: 2px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .cta-nav:hover {
+            background: var(--gold);
+            color: var(--text);
+        }
+
+        /* Hero */
+        .hero {
+            padding-top: 10rem;
+            padding-bottom: 6rem;
+            padding-left: 3rem;
+            padding-right: 3rem;
+            background: var(--bg-primary);
+            position: relative;
+            overflow: hidden;
+            margin-top: 70px;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 100px;
+            right: -150px;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(212, 165, 116, 0.08) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -50px;
+            left: 10%;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(27, 58, 58, 0.05) 0%, transparent 70%);
+            border-radius: 50%;
+            animation: float 8s ease-in-out infinite reverse;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .hero-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            animation: slideUp 0.8s ease-out 0.2s forwards;
+        }
+
+        .hero .subtitle {
+            font-size: 1.3rem;
+            color: var(--text-light);
+            max-width: 700px;
+            margin-bottom: 2.5rem;
+            line-height: 1.8;
+            font-weight: 300;
+            opacity: 0;
+            animation: slideUp 0.8s ease-out 0.4s forwards;
+        }
+
+        .hero-ctas {
+            display: flex;
+            gap: 1.5rem;
+            align-items: center;
+            opacity: 0;
+            animation: slideUp 0.8s ease-out 0.6s forwards;
+            flex-wrap: wrap;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .btn {
+            padding: 1rem 2.2rem;
+            border: none;
+            border-radius: 2px;
+            font-family: 'Syne', sans-serif;
+            font-weight: 500;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: var(--text);
+            color: var(--bg-primary);
+        }
+
+        .btn-primary:hover {
+            background: var(--gold);
+            color: var(--text);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--text);
+            border: 2px solid var(--text);
+        }
+
+        .btn-secondary:hover {
+            background: var(--text);
+            color: var(--bg-primary);
+            transform: translateY(-2px);
+        }
+
+        /* Section */
+        .section {
+            padding: 5rem 3rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            background: var(--bg-primary);
+        }
+
+        .section-header {
+            margin-bottom: 4rem;
+            position: relative;
+        }
+
+        .section-label {
+            font-size: 0.75rem;
+            letter-spacing: 0.15em;
+            color: var(--gold);
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .section h2 {
+            margin-bottom: 1rem;
+            color: var(--text);
+        }
+
+        .section-subtitle {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            max-width: 600px;
+            line-height: 1.8;
+            font-weight: 300;
+        }
+
+        /* Problem Section */
+        .problem-section {
+            background: var(--bg-secondary);
+            border-left: 4px solid var(--gold);
+        }
+
+        .problem-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+            margin-top: 2rem;
+        }
+
+        .problem-card {
+            padding: 2rem;
+            background: var(--bg-primary);
+            border-radius: 2px;
+            border: 1px solid var(--border);
+        }
+
+        .problem-card h4 {
+            font-family: 'Crimson Text', serif;
+            font-size: 1.3rem;
+            margin-bottom: 0.75rem;
+            color: var(--text);
+        }
+
+        .problem-card p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* Solution Section */
+        .solution-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            margin-bottom: 3rem;
+        }
+
+        .solution-content h3 {
+            margin-bottom: 1rem;
+            color: var(--text);
+        }
+
+        .solution-list {
+            list-style: none;
+            margin: 1.5rem 0;
+        }
+
+        .solution-list li {
+            padding: 0.8rem 0;
+            padding-left: 2rem;
+            position: relative;
+            color: var(--text-light);
+            line-height: 1.7;
+        }
+
+        .solution-list li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+            font-weight: 600;
+            font-size: 1.2rem;
+        }
+
+        /* Services */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .service {
+            padding: 3rem;
+            background: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-radius: 2px;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s ease;
+        }
+
+        .service:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.1);
+        }
+
+        .service-label {
+            font-size: 0.75rem;
+            letter-spacing: 0.15em;
+            color: var(--gold);
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .service h3 {
+            margin-bottom: 0.5rem;
+            color: var(--text);
+        }
+
+        .service p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .service ul {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .service ul li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+            color: var(--text-light);
+            font-size: 0.9rem;
+            line-height: 1.7;
+        }
+
+        .service ul li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+            font-weight: 600;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .testimonial {
+            padding: 2.5rem;
+            background: var(--bg-secondary);
+            border: 1px solid var(--border);
+            border-top: 3px solid var(--gold);
+            border-radius: 2px;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .testimonial:hover {
+            transform: translateY(-2px);
+        }
+
+        .testimonial-text {
+            font-family: 'Crimson Text', serif;
+            font-size: 1.1rem;
+            font-style: italic;
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--text);
+            font-size: 0.9rem;
+        }
+
+        .testimonial-project {
+            font-size: 0.8rem;
+            color: var(--text-light);
+            font-weight: 300;
+            margin-top: 0.25rem;
+        }
+
+        /* Form Section */
+        .form-section {
+            background: linear-gradient(135deg, var(--text) 0%, var(--text-light) 100%);
+            color: var(--bg-primary);
+            padding: 5rem 3rem;
+            border-radius: 2px;
+            margin: 4rem auto;
+            max-width: 1000px;
+            text-align: center;
+        }
+
+        .form-section h2 {
+            color: var(--bg-primary);
+            margin-bottom: 1rem;
+        }
+
+        .form-section .section-subtitle {
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 2.5rem;
+            text-align: center;
+        }
+
+        .form-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .form-text {
+            text-align: left;
+        }
+
+        .form-text h4 {
+            font-family: 'Crimson Text', serif;
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            color: var(--bg-primary);
+        }
+
+        .form-text p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        .form-text ul {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .form-text li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 0.9rem;
+        }
+
+        .form-text li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+            font-weight: 600;
+        }
+
+        .google-form-embed {
+            background: var(--bg-primary);
+            padding: 2rem;
+            border-radius: 2px;
+            overflow: hidden;
+        }
+
+        .google-form-embed iframe {
+            width: 100%;
+            height: 500px;
+            border: none;
+        }
+
+        .email-alternative {
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            text-align: center;
+        }
+
+        .email-alternative p {
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+        }
+
+        .email-alternative a {
+            color: var(--gold);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .email-alternative a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--text);
+            color: rgba(255, 255, 255, 0.7);
+            padding: 3rem;
+            text-align: center;
+            border-top: 1px solid var(--border);
+        }
+
+        .footer-links {
+            margin-bottom: 1.5rem;
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--gold);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .footer-credit {
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        /* Scroll Animation */
+        @keyframes fadeInOnScroll {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-on-scroll {
+            opacity: 0;
+        }
+
+        .fade-on-scroll.visible {
+            animation: fadeInOnScroll 0.7s ease-out forwards;
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .solution-grid,
+            .form-wrapper {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                padding: 1rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            h2 {
+                font-size: 2rem;
+            }
+
+            .hero {
+                padding: 6rem 2rem 3rem;
+                margin-top: 70px;
+            }
+
+            .section {
+                padding: 3rem 2rem;
+            }
+
+            .hero-ctas {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .form-wrapper {
+                grid-template-columns: 1fr;
+            }
+
+            .google-form-embed iframe {
+                height: 600px;
+            }
+
+            .services-grid,
+            .testimonials,
+            .problem-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .logo-subtitle {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo-section">
+            <div class="logo">SEJAL KHADKIKAR</div>
+            <div class="logo-subtitle">Product Operations & Digital Systems Consultant</div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#problem">Why</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#results">Results</a></li>
+            <li><a href="#waitlist" class="cta-nav">Get Started</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Product Strategy for Founders Who Think Clearly</h1>
+            <p class="subtitle">
+                Most founders know what they want to build. They're stuck on MVP clarity, systems design, and 
+                execution. I help wellness, lifestyle, and digital product founders turn ideas into launch-ready MVPs 
+                with a roadmap that works.
+            </p>
+            <div class="hero-ctas">
+                <a href="https://calendar.app.google/XfBc4XCWKGk1nRS58" class="btn btn-primary" target="_blank">Book a clarity call</a>
+                <a href="#waitlist" class="btn btn-secondary">Join waitlist</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Problem -->
+    <section class="section problem-section" id="problem">
+        <div class="section-header">
+            <div class="section-label">The Reality</div>
+            <h2>What's actually holding you back</h2>
+            <p class="section-subtitle">
+                Three things most founders are stuck on. All fixable with the right strategy.
+            </p>
+        </div>
+
+        <div class="problem-grid">
+            <div class="problem-card fade-on-scroll">
+                <h4>Unclear MVP Scope</h4>
+                <p>
+                    You know what you want to build, but not what version one should actually be. 
+                    Scope creep, delayed launch, confused priorities. You need clarity on what matters first.
+                </p>
+            </div>
+            <div class="problem-card fade-on-scroll">
+                <h4>No Systems Foundation</h4>
+                <p>
+                    Operations happen ad-hoc. User data lives everywhere. You're spending time on busywork 
+                    instead of product. You need structure before you scale.
+                </p>
+            </div>
+            <div class="problem-card fade-on-scroll">
+                <h4>Missing Go-to-Market</h4>
+                <p>
+                    You have a product idea, but no plan to actually get users. How do you recruit? 
+                    What are you measuring? What's success?
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+        <div class="section-header">
+            <div class="section-label">Offerings</div>
+            <h2>Two ways to work together</h2>
+            <p class="section-subtitle">From a quick clarity session to a complete strategy sprint.</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service fade-on-scroll">
+                <div class="service-label">Quick Start</div>
+                <h3>Product Clarity Call</h3>
+                <div class="service-price">Free • 30 minutes</div>
+                <p>
+                    Let's talk about your product, your challenges, and what clarity would actually look like for you. 
+                    This is a genuine conversation, not a sales pitch.
+                </p>
+                <ul>
+                    <li>Understand your vision and constraints</li>
+                    <li>Identify the real blockers</li>
+                    <li>Real feedback on your direction</li>
+                    <li>Next steps you can start today</li>
+                </ul>
+                <a href="https://calendar.app.google/XfBc4XCWKGk1nRS58" class="btn btn-primary" target="_blank">Book a call</a>
+            </div>
+
+            <div class="service fade-on-scroll">
+                <div class="service-label">Deep Work</div>
+                <h3>Strategy Sprint</h3>
+                <div class="service-price">Custom • 2 weeks</div>
+                <p>
+                    I do the work. MVP strategy, workflow systems, user research, documentation, launch operations. 
+                    You get everything needed to move forward with clarity and confidence.
+                </p>
+                <ul>
+                    <li>MVP roadmap & feature prioritization</li>
+                    <li>User research & personas</li>
+                    <li>Workflow systems (Notion, automation)</li>
+                    <li>Product documentation</li>
+                    <li>Launch checklist & GTM plan</li>
+                </ul>
+                <a href="#waitlist" class="btn btn-primary">Join waitlist</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results / Testimonials -->
+    <section class="section" id="results">
+        <div class="section-header">
+            <div class="section-label">Social Proof</div>
+            <h2>What founders say</h2>
+            <p class="section-subtitle">Results from real products and real founders.</p>
+        </div>
+
+        <div class="testimonials">
+            <div class="testimonial fade-on-scroll">
+                <p class="testimonial-text">
+                    "Working with Sejal completely changed how I think about building product. She turned our chaotic 
+                    idea into a clear MVP strategy and systems we actually use daily."
+                </p>
+                <p class="testimonial-author">Zahava</p>
+                <p class="testimonial-project">Minx — Wellness MVP Strategy</p>
+            </div>
+
+            <div class="testimonial fade-on-scroll">
+                <p class="testimonial-text">
+                    "What impressed me was her understanding of product operations alongside the actual business. 
+                    Most consultants pick one. She got both right, and the systems scale."
+                </p>
+                <p class="testimonial-author">Ernie</p>
+                <p class="testimonial-project">RightStaff — Operations Architecture</p>
+            </div>
+
+            <div class="testimonial fade-on-scroll">
+                <p class="testimonial-text">
+                    "Sejal's clarity on product strategy combined with systems thinking is rare. She helped us see 
+                    what actually matters for launch, and we moved way faster because of it."
+                </p>
+                <p class="testimonial-author">Aaisha</p>
+                <p class="testimonial-project">Ritual App — Stealth Startup, Product Lab</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Waitlist / Form -->
+    <section class="form-section" id="waitlist">
+        <h2>Ready to get started?</h2>
+        <p class="section-subtitle">
+            Join the waitlist for the next Strategy Sprint, or book a free clarity call today.
+        </p>
+
+        <div class="form-wrapper">
+            <div class="form-text">
+                <h4>What happens next</h4>
+                <p>Submit the form on the right, and I'll:</p>
+                <ul>
+                    <li>Reach out within 24 hours</li>
+                    <li>Send you a calendar link for a free clarity call</li>
+                    <li>We talk about your specific product</li>
+                    <li>Decide together if a sprint makes sense</li>
+                </ul>
+                <p style="margin-top: 2rem;">
+                    No pressure. No sales pitch. Just a genuine conversation about your product and what you need.
+                </p>
+            </div>
+
+            <div class="google-form-embed">
+                <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSe_placeholder/viewform?embedded=true" frameborder="0" marginheight="0" marginwidth="0">
+                    Loading…
+                </iframe>
+
+                <div class="email-alternative">
+                    <p>Prefer email? Reach out directly:</p>
+                    <a href="mailto:khadkikarsejal@gmail.com">khadkikarsejal@gmail.com</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section" style="text-align: center;">
+        <div class="section-header">
+            <h2>One call can change everything</h2>
+            <p class="section-subtitle" style="margin-bottom: 2rem;">
+                A 30-minute clarity conversation can give you the direction you've been missing.
+            </p>
+        </div>
+        <a href="https://calendar.app.google/XfBc4XCWKGk1nRS58" class="btn btn-primary" target="_blank">Book your clarity call</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <a href="mailto:khadkikarsejal@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/in/sejal-khadkikar" target="_blank">LinkedIn</a>
+        </div>
+        <p class="footer-credit">© 2025 Sejal Khadkikar — Product Operations & Digital Systems Consultant. Wellness, lifestyle, and early-stage digital product businesses.</p>
+    </footer>
+
+    <script>
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#waitlist') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth' });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
